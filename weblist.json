@@ -1,0 +1,271 @@
+[
+  {
+    "name": "Taobao (淘宝)",
+    "website": "taobao.com",
+    "model": "C2C",
+    "note": "China's largest C2C marketplace, requires mobile number for registration/verification."
+  },
+  {
+    "name": "Tmall (天猫)",
+    "website": "tmall.com",
+    "model": "B2C",
+    "note": "A subsidiary of Alibaba, focuses on branded goods, requires mobile number for sign-up."
+  },
+  {
+    "name": "JD.com (京东)",
+    "website": "jd.com",
+    "model": "B2C",
+    "note": "Known for fast logistics and authenticity, requires mobile number for registration."
+  },
+  {
+    "name": "Pinduoduo (拼多多)",
+    "website": "pinduoduo.com",
+    "model": "Social E-commerce",
+    "note": "Mobile-first platform famous for group-buying, uses mobile number for sign-up and social features."
+  },
+  {
+    "name": "Douyin E-commerce (抖音电商)",
+    "website": "douyin.com",
+    "model": "Content/Live-stream E-commerce",
+    "note": "TikTok's Chinese version, sign-up is typically tied to a mobile number for verification."
+  },
+  {
+    "name": "Xiaohongshu (小红书)",
+    "website": "xiaohongshu.com",
+    "model": "Social Commerce/Lifestyle",
+    "note": "Known as 'Little Red Book', registration is linked to a mobile number or social account like WeChat, which in turn is tied to a mobile number."
+  },
+  {
+    "name": "Suning (苏宁)",
+    "website": "suning.com",
+    "model": "O2O/Retail E-commerce",
+    "note": "Major retailer of electronics and home appliances, requires mobile number for account creation."
+  },
+  {
+    "name": "Vipshop (唯品会)",
+    "website": "vip.com",
+    "model": "Flash Sales/Discount B2C",
+    "note": "Specializes in flash sales for branded products, requires mobile number for registration."
+  },
+  {
+    "name": "1688 (Alibaba)",
+    "website": "1688.com",
+    "model": "B2B/Wholesale",
+    "note": "Alibaba's domestic wholesale platform, requires mobile number for registration."
+  },
+  {
+    "name": "Dangdang (当当)",
+    "website": "dangdang.com",
+    "model": "B2C/Books & Media",
+    "note": "Started as a book retailer, provides sign-up options including mobile number."
+  },
+  {
+    "name": "Meituan (美团)",
+    "website": "meituan.com",
+    "model": "Local Services/E-commerce",
+    "note": "Dominant platform for food delivery and local services, account registration is primarily mobile number-based."
+  },
+  {
+    "name": "Dianping (大众点评)",
+    "website": "dianping.com",
+    "model": "Local Services/Reviews (O2O)",
+    "note": "A service similar to Yelp/Meituan, sign-up is tied to mobile verification."
+  },
+  {
+    "name": "Kaola (考拉)",
+    "website": "kaola.com",
+    "model": "Cross-border B2C",
+    "note": "Cross-border platform (acquired by Alibaba), requires mobile number for sign-up and identity verification."
+  },
+  {
+    "name": "Yihaodian (1号店)",
+    "website": "yhd.com",
+    "model": "B2C/Grocery",
+    "note": "Online grocery and household goods retailer, uses mobile number for registration/order tracking."
+  },
+  {
+    "name": "Goofish (闲鱼)",
+    "website": "goofish.com",
+    "model": "C2C/Second-hand",
+    "note": "Alibaba's platform for used goods, mobile sign-up is mandatory and linked to Taobao/Alipay accounts."
+  },
+  {
+    "name": "Weidian (微店)",
+    "website": "weidian.com",
+    "model": "Social Commerce/Mini-Apps",
+    "note": "Platform for building mobile shops, utilizes mobile number for account registration."
+  },
+  {
+    "name": "SMZDM (什么值得买)",
+    "website": "smzdm.com",
+    "model": "Content/Deals Community",
+    "note": "A consumer recommendation and deal platform with e-commerce integration, requires mobile number verification for full membership."
+  },
+  {
+    "name": "GOME (国美)",
+    "website": "gome.com.cn",
+    "model": "Electronics Retail E-commerce",
+    "note": "Major competitor to Suning, particularly in electronics, uses mobile number for registration."
+  },
+  {
+    "name": "Mogujie (蘑菇街)",
+    "website": "mogujie.com",
+    "model": "Social E-commerce/Fashion",
+    "note": "Female-focused fashion and lifestyle platform, sign-up is primarily mobile number-based."
+  },
+  {
+    "name": "Secoo (寺库)",
+    "website": "secoo.com",
+    "model": "Luxury B2C",
+    "note": "One of China's largest luxury e-commerce platforms, requires mobile number for registration/verification."
+  },
+  {
+    "number": 1,
+    "name": "Daraz.com.bd"
+  },
+  {
+    "number": 2,
+    "name": "Chaldal.com"
+  },
+  {
+    "number": 3,
+    "name": "Bikroy.com"
+  },
+  {
+    "number": 4,
+    "name": "Bdstall.com"
+  },
+  {
+    "number": 5,
+    "name": "Shwapno.com"
+  },
+  {
+    "number": 6,
+    "name": "Shajgoj.com"
+  },
+  {
+    "number": 7,
+    "name": "Sindabad.com"
+  },
+  {
+    "number": 8,
+    "name": "Startech.com.bd"
+  },
+  {
+    "number": 9,
+    "name": "Rokomari.com"
+  },
+  {
+    "number": 10,
+    "name": "Arogga.com"
+  },
+  {
+    "number": 11,
+    "name": "Ryans.com"
+  },
+  {
+    "number": 12,
+    "name": "Othoba.com"
+  },
+  {
+    "number": 13,
+    "name": "Bagdoom.com"
+  },
+  {
+    "number": 14,
+    "name": "Ajkerdeal.com"
+  },
+  {
+    "number": 15,
+    "name": "Jahajis.com"
+  },
+  {
+    "number": 16,
+    "name": "PriyoShop.com"
+  },
+  {
+    "number": 17,
+    "name": "Abc.com.bd"
+  },
+  {
+    "number": 18,
+    "name": "Bongo.bd"
+  },
+  {
+    "number": 19,
+    "name": "Pickaboo.com"
+  },
+  {
+    "number": 20,
+    "name": "Bdshop.com"
+  },
+  {
+    "number": 21,
+    "name": "Akhoni.com"
+  },
+  {
+    "number": 22,
+    "name": "Shadhin.com"
+  },
+  {
+    "number": 23,
+    "name": "Smarte Shop BD"
+  },
+  {
+    "number": 24,
+    "name": "Electronics.com.bd"
+  },
+  {
+    "number": 25,
+    "name": "Alibaba.com"
+  },
+  {
+    "number": 26,
+    "name": "ClickBD.com"
+  },
+  {
+    "number": 27,
+    "name": "BuyMobile.com"
+  },
+  {
+    "number": 28,
+    "name": "BD SHOP"
+  },
+  {
+    "number": 29,
+    "name": "Meenabazaronline.com"
+  },
+  {
+    "number": 30,
+    "name": "Boibazar.com"
+  },
+  {
+    "number": 31,
+    "name": "Swap.com.bd"
+  },
+  {
+    "number": 32,
+    "name": "Shohoz.com"
+  },
+  {
+    "number": 33,
+    "name": "Apex4u.com"
+  },
+  {
+    "number": 34,
+    "name": "Batabd.com"
+  },
+  {
+    "number": 35,
+    "name": "Foodpanda.com"
+  },
+  {
+    "number": 36,
+    "name": "Motionview.com.bd"
+  },
+  {
+    "number": 37,
+    "name": "Fabrilife.com"
+  },
+  {}
+]
